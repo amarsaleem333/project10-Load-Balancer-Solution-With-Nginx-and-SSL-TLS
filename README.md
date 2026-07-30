@@ -2,7 +2,6 @@
 
 <img width="1024" height="500" alt="image" src="https://github.com/user-attachments/assets/f510be25-0749-440a-878a-d4289fbbb6a6" />
 
-
 # 🚀 High-Availability Web Architecture with Nginx Load Balancer, SSL, and Centralized Database
 
 This repository details the deployment of a resilient, multi-server web architecture using **Nginx** as a Layer 7 Load Balancer, **Apache/PHP** web servers, a centralized **MySQL** database, **DuckDNS** for dynamic DNS, and **Certbot (Let's Encrypt)** for automated SSL/TLS termination.
